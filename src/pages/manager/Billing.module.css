@@ -1,0 +1,124 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.header h1 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.header p {
+  color: #6c757d;
+  font-size: 0.875rem;
+  margin-top: 2px;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.statCard {
+  background: white;
+  border-radius: 12px;
+  padding: 1.25rem;
+  border-top: 3px solid #e9ecef;
+}
+
+.green { border-top-color: #22c55e; }
+.orange { border-top-color: #f59e0b; }
+.red { border-top-color: #ef4444; }
+.blue { border-top-color: #4361ee; }
+
+.statLabel {
+  font-size: 0.8rem;
+  color: #6c757d;
+  margin-bottom: 0.5rem;
+}
+
+.statValue {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.filters {
+  display: flex;
+  gap: 8px;
+}
+
+.filter {
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  border: 1px solid #e9ecef;
+  background: white;
+  font-size: 0.875rem;
+  color: #6c757d;
+  font-family: inherit;
+  transition: all 0.15s;
+}
+
+.filter:hover {
+  border-color: #4361ee;
+  color: #4361ee;
+}
+
+.filterActive {
+  background: #4361ee;
+  color: white;
+  border-color: #4361ee;
+}
+
+.table {
+  background: white;
+  border: 1px solid #e9ecef;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.tableHeader {
+  display: grid;
+  grid-template-columns: 2fr 2fr 1fr 1.5fr 1fr;
+  padding: 0.75rem 1.25rem;
+  background: #f8f9fa;
+  border-bottom: 1px solid #e9ecef;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #6c757d;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.tableRow {
+  display: grid;
+  grid-template-columns: 2fr 2fr 1fr 1.5fr 1fr;
+  padding: 0.875rem 1.25rem;
+  border-bottom: 1px solid #f1f3f5;
+  align-items: center;
+  font-size: 0.875rem;
+  transition: background 0.15s;
+}
+
+.tableRow:last-child { border-bottom: none; }
+.tableRow:hover { background: #f8f9fa; }
+
+.memberName {
+  font-weight: 500;
+  color: #1a1a2e;
+}
+
+.desc { color: #6c757d; font-size: 0.8rem; }
+.amount { font-weight: 600; color: #1a1a2e; }
+.date { color: #6c757d; font-size: 0.8rem; }
+
+.status {
+  display: inline-flex;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}

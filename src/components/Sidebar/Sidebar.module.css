@@ -1,0 +1,118 @@
+.sidebar {
+  width: 240px;
+  flex-shrink: 0;
+  background: #1a1a2e;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem 1rem;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  margin-bottom: 2rem;
+  padding: 0 0.5rem;
+}
+
+.logo h2 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 4px;
+}
+
+.roleTag {
+  font-size: 0.7rem;
+  background: #4361ee;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-weight: 500;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0.65rem 0.75rem;
+  border-radius: 8px;
+  color: #94a3b8;
+  font-size: 0.9rem;
+  transition: all 0.15s ease;
+}
+
+.link:hover {
+  background: #ffffff10;
+  color: white;
+}
+
+.linkActive {
+  background: #4361ee;
+  color: white;
+}
+
+.icon {
+  font-size: 1rem;
+  width: 20px;
+  text-align: center;
+}
+
+.footer {
+  border-top: 1px solid #ffffff15;
+  padding-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #4361ee;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.9rem;
+  flex-shrink: 0;
+}
+
+.userName {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: white;
+}
+
+.userRole {
+  font-size: 0.7rem;
+  color: #64748b;
+}
+
+.logout {
+  background: none;
+  color: #64748b;
+  font-size: 0.8rem;
+  text-align: left;
+  padding: 4px 0;
+  transition: color 0.15s;
+}
+
+.logout:hover {
+  color: #ef4444;
+}

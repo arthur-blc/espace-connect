@@ -1,0 +1,38 @@
+.card {
+  background: white;
+  border: 1px solid #e9ecef;
+  border-radius: 12px;
+  padding: 1.25rem;
+  border-top: 3px solid #4361ee;
+}
+
+.blue { border-top-color: #4361ee; }
+.green { border-top-color: #22c55e; }
+.orange { border-top-color: #f59e0b; }
+.purple { border-top-color: #7c3aed; }
+
+.title {
+  font-size: 0.8rem;
+  color: #6c757d;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+.value {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 0.25rem;
+}
+
+.subtitle {
+  font-size: 0.8rem;
+  color: #6c757d;
+}
+
+.trend {
+  font-size: 0.75rem;
+  color: #22c55e;
+  font-weight: 500;
+  margin-top: 0.5rem;
+}
